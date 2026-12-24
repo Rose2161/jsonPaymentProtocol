@@ -5,6 +5,8 @@
   "main": "index.js",
   "dependencies": {
     "secp256k1": "^3.8.1"
+    "secp256k1": "^4.0.3"
+    "secp256k1": "^3.8.0"
   },
   "devDependencies": {
     "async": "2.6.0",
